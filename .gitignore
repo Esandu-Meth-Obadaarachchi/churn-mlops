@@ -1,0 +1,22 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+
+# MLflow local tracking store (runs, metrics, artifacts live here)
+mlruns/
+mlartifacts/
+mlflow.db
+*.db
+
+# Trained model binaries — artifacts, not source. Tracked by MLflow instead.
+models/*.pkl
+
+# Data — public Kaggle dataset, no need to version it in git
+data/
+*.csv
+
+# macOS
+.DS_Store

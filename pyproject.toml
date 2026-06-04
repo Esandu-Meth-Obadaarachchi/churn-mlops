@@ -1,0 +1,5 @@
+[tool.pytest.ini_options]
+# Put the project root on sys.path so tests can `from src.app import app`.
+pythonpath = ["."]
+# Only look for tests in tests/ (don't crawl venv, mlruns, etc.).
+testpaths = ["tests"]
